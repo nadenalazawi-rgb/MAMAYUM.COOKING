@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ENG" dir="rtl">
+<head>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAMAYUM COOKING</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+<header class="hero-banner">
+    <div class="logo-container">
+        <img src="logo.jpg" alt="mamayum_logo " class="logo">
+        <h1 class="restaurant-name">MAMAYUM</h1> </div>
+</header>
+<section class="about-section">
+    <div class="about-container">
+        <div class="about-image">
+            <img src="start-story.jpg" alt="بداية ماما يوم">
+        </div>
+        
+        <div class="about-text">
+            <h2>من أين بدأنا؟</h2>
+            <p>
+            بدأت فكرة "ماما يوم" من مطبخنا الصغير، حيث كانت جدتي رحمها الله تطهو بحب لكل العائلة
+             وكان نفس الاكل لا يعلى عليه وكان الاحفاد ينادوها بهذا اللقب (مامايوم) 
+                أردنا أن نشارك هذه اللمسة الدافئة والنكهة الأصلية مع الجميع، لنثبت أن الأكل البيتي 
+                ليس مجرد وجبة، بل هو قصة حب تُقدم في كل طبق.
+            </p>
+            <p>
+               
+             انطلقنا من صفحة بسيطة على الانستغرام، وباذن الله رح يصير  "ماما يوم" وجهتكم الأولى للأكل العراقي الأصيل.@Mamayum_cooking
+            </p>
+        </div>
+    </div>
+</section>
+
+
+        <ul>
+            <li><a href="#">main</a></li>
+            <li><a href="#menu">manue</a></li>
+            <li><a href="#footer"> contact</a></li>
+        </ul>
+    </nav>
+    <section id="menu">
+        <div class="menu-grid">  
+        <div class="menu-container">
+            <div class="item" onclick="openOrder('دولمة')">
+                <img src="dolma.jpg" alt="dolma">
+                <p class="food-title"> دولمة </p>
+                <p>20,000</p> 
+            </div>
+            </div>
+            <div class="menu-container">
+            <div class="item" onclick="openOrder('برياني')">
+                <img src="beriany.JPG.jpg" alt="beriany">
+               <p class="food-title"> برياني </p>
+               <p>18,000</p> 
+            </div>
+            </div>
+             <div class="menu-container">
+            <div class="item" onclick="openOrder('فاصوليا')">
+                <img src="FASOLIA.JPG.jpg" alt="FASOLIA">
+                <p class="food-title"> فاصوليا </p>
+                <p>6,000</p> 
+                </div>
+            </div>
+                <div class="menu-container">
+            <div class="item" onclick="openOrder('تشريب')">
+                <img src="TASHREEB.JPG.jpg" alt="TASHREEB">
+               <p class="food-title"> تشريب </p>
+                 <p>25,000</p> 
+            </div>
+            </div>
+            <div class="menu-container">
+            <div class="item" onclick="openOrder('كرات اللحم')">
+                <img src="MEATBALLS.JPG.jpg" alt="MEATBALLS">
+               <p class="food-title">كرات اللحم  </p>
+                 <p>18,000</p> 
+                </div>
+            </div>
+            <div class="menu-container">
+            <div class="item" onclick="openOrder('تبسي باذنجان ملفوف')">
+                <img src="MALFOOF_TAPSI.JPG.jpg" alt="MALFOOF_TAPSI">
+                <p class="food-title">تبسي باذنجان ملفوف  </p>
+                <p>15,000</p> 
+             </div>
+            </div>
+            </div>
+
+    </section>
+<section id="order-page" style="display:none; padding: 20px; border: 2px solid #8B4513; margin: 20px; background: #fff;">
+    <h2 id="food-name">اسم الأكلة</h2>
+    <div id="dolma-options"
+        class="options-group">
+    <p> <b>مستوى حموضتها:</b></p>
+    <input type="radio" name="sour" value="low"> قليلة
+    <input type="radio" name="sour" value="medium"> معتدلة
+    <input type="radio" name="sour" value=" extra">  فول حامضة
+
+    <p><b> تعديلات:</b></p>
+    <input type="checkbox"> بدون بصل
+    <input type="checkbox"> بدون سلق
+    <input type="checkbox"> بدون فلفل
+    <input type="checkbox"> بدون ضلوع
+    <input type="checkbox"> بدون طماطم
+    <input type="checkbox"> دولمة حمرة
+    <input type="checkbox"> دولمة صفرة
+    <p><b>ملاحظات إضافية:</b></p>
+    <textarea id="comment" rows="4" cols="30" placeholder="اكتب ملاحظاتك هنا..."></textarea>
+    </div>
+    <div id="beriany-options"
+        class="options-group">
+       <p> <b>اضافات البرياني</b></p>
+       <input type="checkbox"> لحم
+        <input type="checkbox"> دجاج
+       <input type="checkbox"> بازلاء
+       <input type="checkbox"> بتيتة
+       <input type="checkbox"> لوز وكشمش 
+        <p><b>ملاحظات إضافية:</b></p>
+    <textarea id="comment" rows="4" cols="30" placeholder="اكتب ملاحظاتك هنا..."></textarea>
+    </div>
+    <div id="FASOLIA-options"
+     class="options-group">
+     <p> <b>اضافات الفاصوليا</b></p>
+      <input type="checkbox"> يابسة
+        <input type="checkbox"> خضراء
+         <input type="checkbox"> لحم
+        <input type="checkbox"> مع رز (+4000)
+ <p><b>ملاحظات إضافية:</b></p>
+    <textarea id="comment" rows="4" cols="30" placeholder="اكتب ملاحظاتك هنا..."></textarea>
+    </div>
+    <div id="MALFOOF_TAPSI-options"
+     class="options-group">
+     <p> <b>اضافات ملفوف الباذنجان</b></p>
+     <input type="range" min="0" max="100" >مستوى المرقة
+     <p><b>ملاحظات إضافية:</b></p>
+    <textarea id="comment" rows="4" cols="30" placeholder="اكتب ملاحظاتك هنا..."></textarea>
+    </div>
+    <div id="MEATBALLS-options"
+     class="options-group">
+     <p> <b>اضافات كرات اللحم</b></p>
+     <input type="checkbox"> مع معكرونة سباكيتي
+        <input type="checkbox"> مع رز
+          <input type="checkbox"> صلصة حمراء
+            <input type="checkbox"> صلصة بيضاء
+        <p><b>ملاحظات إضافية:</b></p>
+    <textarea id="comment" rows="4" cols="30" placeholder="اكتب ملاحظاتك هنا..."></textarea>
+    </div>
+    <div id="TASHREEB-options"
+     class="options-group">
+     <p> <b>اضافات التشريب </b></p>
+      <input type="radio" name="g">لحم 
+       <input type="radio" name="g">دجاج 
+        <p><b>ملاحظات إضافية:</b></p>
+    <textarea id="comment" rows="4" cols="30" placeholder="اكتب ملاحظاتك هنا..."></textarea>
+    </div>
+    <br><br>
+     <button onclick="confirmOrder()" style="background: #D35400; color: white;">تأكيد الطلب</button>
+    <button onclick="hideOrder()" style="background: #ccc; padding: 10px;">إلغاء</button>
+</section>
+    <footer id="footer">
+        <p>contact us: 07822654378</p>
+        <p>baghdad alqadisiyah</p>
+        <p>instagram/tiktok:Mamayum_cooking</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
